@@ -1,6 +1,6 @@
 {
   "kind": "pcb",
-  "name": "NM-CYD-C5 Handheld I2C Game Controller",
+  "name": "NM-CYD-C5 Retro-Go 14-Button I2C Controller",
   "source": "controller.kicad_pcb",
   "qty": 5,
   "options": {

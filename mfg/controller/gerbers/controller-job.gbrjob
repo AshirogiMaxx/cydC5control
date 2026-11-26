@@ -5,13 +5,13 @@
       "Application": "Pcbnew",
       "Version": "10.0.8"
     },
-    "CreationDate": "2026-11-23T14:34:07-06:00"
+    "CreationDate": "2026-11-23T19:55:17-06:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
       "Name": "controller",
       "GUID": "636f6e74-726f-46c6-9c65-722e6b696361",
-      "Revision": "1.0"
+      "Revision": "2.0"
     },
     "Size": {
       "X": 144.1499,
