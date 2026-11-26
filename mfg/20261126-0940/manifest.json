@@ -1,0 +1,46 @@
+{
+  "spec": 1,
+  "title": "NM-CYD-C5 Retro-Go 14-Button I2C Controller",
+  "ship_to": "MX",
+  "parts": [
+    {
+      "name": "NM-CYD-C5 Retro-Go 14-Button I2C Controller",
+      "kind": "pcb",
+      "qty": 5,
+      "options": {
+        "layers": 2,
+        "thickness_mm": 1.6,
+        "color": "green",
+        "finish": "hasl_lead_free",
+        "copper_oz": 1
+      },
+      "features": {
+        "width_mm": 144.0,
+        "height_mm": 59.0,
+        "min_drill_mm": 0.3
+      },
+      "files": {
+        "gerbers": "controller/gerbers",
+        "bom": "controller/bom.csv",
+        "positions": "controller/positions.csv"
+      },
+      "assemble": 2
+    }
+  ],
+  "files": {
+    "controller/bom.csv": "6c4062acb143373e6a39c4b64030aee988eb67b632abe1cbe2e251121313c33a",
+    "controller/gerbers/controller-B_Cu.gbl": "14f5fa5e4213cafd192885062d7195d054544e8f70db4bb9952161737cd02c8e",
+    "controller/gerbers/controller-B_Mask.gbs": "412ff1ce0b91c284b303eba57e4fc4f91e29780b4bac2ff882143596196c686c",
+    "controller/gerbers/controller-B_Paste.gbp": "a02fc600f3e6888927b5da3af5cb07abe4097e9a26f8a790b703a3024ace0144",
+    "controller/gerbers/controller-B_Silkscreen.gbo": "4a10ac5d4485dc3f90231beac23ef569848717e0591c6534fb977cd03d33016b",
+    "controller/gerbers/controller-Edge_Cuts.gm1": "e9ee4a132d6649519b6b4f10ecbc2241c31b10b0d643e89455fab822799d50f1",
+    "controller/gerbers/controller-F_Cu.gtl": "cfa0b1c474217ece6e4954c3a15b1dc2fef23c7d288c059bd116e4686f221ccb",
+    "controller/gerbers/controller-F_Mask.gts": "b6f911b2082d57797a225b4c73d3164c0e03afe8dc6651d40a6d9c60788c9f1f",
+    "controller/gerbers/controller-F_Paste.gtp": "0812e73d4dae301fd469619b2e702d8b0e0eb6960f62b530692580bd45c71b58",
+    "controller/gerbers/controller-F_Silkscreen.gto": "46ec60e84c027923f7503ba996b5e2d3a58f83edd642bd1cf1ccc339545fa885",
+    "controller/gerbers/controller-NPTH.drl": "abaa0421bb32a118bb62453354e5d989fc7e5cc1adb5fe81e7eecd4fede904fc",
+    "controller/gerbers/controller-PTH.drl": "46bcb2e86dade90620896995a1af9eb60d2c0752a8157082c4135643badf1378",
+    "controller/gerbers/controller-job.gbrjob": "c70b89ad51aafdcae34fd25d93b9b4ac10a262905663573e6358041e6007e508",
+    "controller/positions.csv": "179c5f5e3495a72877f829c90cc2890dcca1911a18cf824da855b31d6c97effd"
+  }
+}
