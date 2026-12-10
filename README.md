@@ -2,7 +2,9 @@
 
 An open-source, SNES-inspired **14-button I²C game controller PCB** designed for the **NM-CYD-C5** (ESP32-C5 "Cheap Yellow Display") and built to work drop-in with the [`nm-cyd-c5` branch of Retro-Go](https://github.com/AshirogiMaxx/retro-go/tree/nm-cyd-c5).
 
-![Controller Layout Reference](control.jpeg)
+| Front (Top) 3D View | Back (Bottom) 3D View |
+| :---: | :---: |
+| ![Controller PCB 3D Front View](docs/controller-3d-front.png) | ![Controller PCB 3D Back View](docs/controller-3d-back.png) |
 
 ## What It Does
 
@@ -164,6 +166,9 @@ Summary of the populated components in [`mfg/controller/controller-bom.csv`](mfg
 │   │   ├── controller.csv          # Exported BOM CSV
 │   │   └── controller-*.g*         # Latest Gerber layers plotted from KiCad
 │   └── controller-all-pos.csv      # Full component placement coordinates
+├── docs/
+│   ├── controller-3d-front.png     # 3D raytraced top view rendered from KiCad 10
+│   └── controller-3d-back.png      # 3D raytraced bottom view (silkscreen artwork & pinout map)
 ├── mfg/
 │   ├── controller/                 # Complete fabrication & assembly package
 │   │   ├── export.sh               # Automated KiCad CLI ERC/DRC/Gerber/BOM/CPL/PDF/STEP export
